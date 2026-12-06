@@ -1,0 +1,8 @@
+No external libraries*required.
+
+Python Version:
+*.x
+
+Libraries Used:
+csv
+statistics*

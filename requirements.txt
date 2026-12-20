@@ -1,8 +1,5 @@
-No external libraries*required.
-
-Python Version:
-*.x
-
-Libraries Used:
-csv
-statistics*
+# No external libraries required.
+# The app uses only the Python standard library (csv, json, statistics,
+# argparse, difflib, unicodedata, collections, dataclasses, pathlib).
+#
+# Python version: 3.10+

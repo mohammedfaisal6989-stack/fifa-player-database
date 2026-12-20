@@ -1,3 +1,11 @@
 __pycache__/
 *.pyc
 .vscode/
+.idea/
+.DS_Store
+*.log
+.env
+
+# Exported analysis files
+players.json
+players-export.*

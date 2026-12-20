@@ -1,92 +1,24 @@
-import csv
-import statistics
+"""Entry point for the FIFA Player Database & Analysis app.
 
-players = []
+Run from the repository root:
 
-with open("../data/raw/players.csv", "r") as file:
-    reader = csv.DictReader(file)
+    python3 src/main.py                 # interactive menu
+    python3 src/main.py search Messi    # search a player
+    python3 src/main.py dream-team --formation 4-3-3
+    python3 src/main.py --help          # all commands
 
-    for row in reader:
-        players.append({
-            "name": row["name"],
-            "club": row["club"],
-            "rating": int(row["rating"])
-        })
+The original version of this file loaded ``../data/raw/players.csv`` relative
+to the current folder and offered Search Player / Search Club / Show Top
+Players. Those features still exist (menu options 1-3); the analysis features
+live in the ``fifa_analysis`` package next to this file.
+"""
 
-ratings = [player["rating"] for player in players]
+import sys
+from pathlib import Path
 
-print("\n===== FIFA PLAYER DATABASE =====")
-print("Total Players:", len(players))
-print("Average Rating:", round(statistics.mean(ratings), 2))
-print("Highest Rating:", max(ratings))
-print("Lowest Rating:", min(ratings))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-while True:
+from fifa_analysis.cli import main
 
-    print("\n1. Search Player")
-    print("2. Search Club")
-    print("3. Show Top Players")
-    print("4. Exit")
-
-    choice = input("\nChoose option: ")
-
-    if choice == "1":
-
-        name = input("Enter player name: ")
-
-        found = False
-
-        for player in players:
-
-            if player["name"].lower() == name.lower():
-
-                print("\nPlayer Found")
-                print("Name:", player["name"])
-                print("Club:", player["club"])
-                print("Rating:", player["rating"])
-
-                found = True
-
-        if not found:
-            print("Player not found")
-
-    elif choice == "2":
-
-        club = input("Enter club name: ")
-
-        found = False
-
-        print()
-
-        for player in players:
-
-            if player["club"].lower() == club.lower():
-
-                print(player["name"], "-", player["rating"])
-
-                found = True
-
-        if not found:
-            print("No players found")
-
-    elif choice == "3":
-
-        top_players = sorted(
-            players,
-            key=lambda x: x["rating"],
-            reverse=True
-        )
-
-        print("\nTop Players")
-
-        for player in top_players:
-
-            print(player["name"], "-", player["rating"])
-
-    elif choice == "4":
-
-        print("Program Ended")
-        break
-
-    else:
-        print("Invalid option")
+if __name__ == "__main__":
+    raise SystemExit(main())

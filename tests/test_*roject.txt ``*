@@ -1,8 +1,20 @@
 Test Results
 
-1.*Search Player: PASS
-2. Search Club* PASS
-3.*Show Top Players: PASS
-4. Statisti*s Display: PASS
+Original checks:
+1. Search Player: PASS
+2. Search Club: PASS
+3. Show Top Players: PASS
+4. Statistics Display: PASS
 
-Application runs *uccessfully.
+Analysis upgrade checks (see tests/test_analysis.py, 20 unit tests):
+5. Partial/fuzzy player search: PASS
+6. Player comparison with verdict: PASS
+7. Top players by stat with filters: PASS
+8. Dream Team builder (4-3-3, 4-4-2, 3-5-2, 4-2-3-1): PASS
+9. Dream Team budget/youth constraints and manual mode: PASS
+10. Club & nationality analysis: PASS
+11. Player role classification: PASS
+12. CSV/JSON export: PASS
+
+Run them with: python3 -m unittest discover -s tests -v
+Application runs successfully.

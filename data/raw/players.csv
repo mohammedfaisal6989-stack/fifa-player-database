@@ -1,21 +1,73 @@
-name,club,rating
-Iniesta,Vissel Kobe,81
-Luis Garcia,KAS Eupen,71
-J Cole,Coventry City,71
-G Pasquale,Udinese,69
-D Yorke,Sunderland,68
-D Odonkor,Alemannia Aachen,66
-Lionel Messi,Inter Miami,91
-Kylian Mbappe,PSG,91
-Erling Haaland,Manchester City,91
-Jude Bellingham,Real Madrid,88
-Kevin De Bruyne,Manchester City,91
-Robert Lewandowski,Barcelona,90
-Mohamed Salah,Liverpool,89
-Harry Kane,Bayern Munich,90
-Vinicius Jr,Real Madrid,89
-Rodrygo,Real Madrid,86
-Pedri,Barcelona,86
-Luka Modric,Real Madrid,87
-Bruno Fernandes,Manchester United,88
-Bukayo Saka,Arsenal,86
+name,club,rating,position,nationality,age,pace,shooting,passing,dribbling,defending,physical
+Iniesta,Vissel Kobe,81,CM,Spain,41,62,72,86,88,55,58
+Luis Garcia,KAS Eupen,71,LW,Spain,44,72,70,74,78,40,60
+J Cole,Coventry City,71,CAM,England,44,68,68,76,80,42,58
+G Pasquale,Udinese,69,LB,Italy,43,66,45,68,65,70,68
+D Yorke,Sunderland,68,ST,Trinidad and Tobago,54,65,72,62,68,35,70
+D Odonkor,Alemannia Aachen,66,RW,Germany,41,88,60,64,72,38,62
+Lionel Messi,Inter Miami,91,RW,Argentina,38,85,92,91,95,35,65
+Kylian Mbappe,PSG,91,ST,France,27,97,90,80,92,36,78
+Erling Haaland,Manchester City,91,ST,Norway,25,89,94,65,80,45,88
+Jude Bellingham,Real Madrid,88,CAM,England,22,80,82,83,87,78,84
+Kevin De Bruyne,Manchester City,91,CAM,Belgium,34,72,86,94,87,64,78
+Robert Lewandowski,Barcelona,90,ST,Poland,37,75,91,79,86,44,82
+Mohamed Salah,Liverpool,89,RW,Egypt,33,89,87,85,90,45,75
+Harry Kane,Bayern Munich,90,ST,England,32,68,93,84,83,47,83
+Vinicius Jr,Real Madrid,89,LW,Brazil,25,95,82,78,92,29,68
+Rodrygo,Real Madrid,86,RW,Brazil,24,90,80,78,88,35,64
+Pedri,Barcelona,86,CM,Spain,23,81,68,86,91,73,66
+Luka Modric,Real Madrid,87,CM,Croatia,40,66,72,90,89,72,65
+Bruno Fernandes,Manchester United,88,CAM,Portugal,31,73,82,89,84,69,77
+Bukayo Saka,Arsenal,86,RW,England,24,87,80,82,87,55,70
+Thibaut Courtois,Real Madrid,89,GK,Belgium,33,45,20,78,45,90,82
+Alisson Becker,Liverpool,89,GK,Brazil,33,50,18,85,48,89,84
+Gianluigi Donnarumma,Manchester City,89,GK,Italy,26,48,15,72,42,91,86
+Ederson,Manchester City,88,GK,Brazil,32,55,20,91,55,86,80
+Virgil van Dijk,Liverpool,89,CB,Netherlands,34,78,60,79,72,91,89
+William Saliba,Arsenal,87,CB,France,24,82,45,72,66,88,84
+Ruben Dias,Manchester City,88,CB,Portugal,28,62,40,74,64,89,88
+Antonio Rudiger,Real Madrid,86,CB,Germany,32,76,55,70,62,87,89
+Marquinhos,PSG,87,CB,Brazil,31,74,52,76,70,88,80
+Alessandro Bastoni,Inter,87,CB,Italy,26,68,42,80,68,88,82
+Achraf Hakimi,PSG,88,RB,Morocco,27,95,72,80,84,78,76
+Trent Alexander-Arnold,Real Madrid,87,RB,England,27,76,66,92,80,76,70
+Alphonso Davies,Bayern Munich,84,LB,Canada,25,96,68,78,84,74,72
+Andrew Robertson,Liverpool,84,LB,Scotland,31,80,58,82,76,80,76
+Theo Hernandez,Al Hilal,85,LB,France,28,93,72,76,82,76,80
+Jules Kounde,Barcelona,86,RB,France,27,84,45,78,76,85,78
+Rodri,Manchester City,91,CDM,Spain,29,64,74,86,80,87,85
+Declan Rice,Arsenal,87,CDM,England,26,72,68,82,78,86,86
+Federico Valverde,Real Madrid,88,CM,Uruguay,27,88,80,86,84,82,86
+Vitinha,PSG,89,CM,Portugal,25,78,68,88,90,76,70
+Martin Odegaard,Arsenal,89,CAM,Norway,27,78,76,89,90,64,66
+Jamal Musiala,Bayern Munich,89,CAM,Germany,22,88,78,82,94,52,64
+Florian Wirtz,Liverpool,88,CAM,Germany,22,84,78,86,92,48,62
+Nicolo Barella,Inter,87,CM,Italy,28,82,74,86,88,78,76
+Alexis Mac Allister,Liverpool,87,CM,Argentina,27,72,76,87,86,78,74
+Joshua Kimmich,Bayern Munich,87,CDM,Germany,30,68,70,90,80,82,76
+Aurelien Tchouameni,Real Madrid,85,CDM,France,25,68,62,80,74,85,86
+Moises Caicedo,Chelsea,86,CDM,Ecuador,24,76,58,80,78,86,84
+Lamine Yamal,Barcelona,89,RW,Spain,18,90,78,84,94,32,58
+Raphinha,Barcelona,89,LW,Brazil,29,92,84,84,90,48,72
+Ousmane Dembele,PSG,90,RW,France,28,95,82,84,93,36,64
+Alexander Isak,Liverpool,88,ST,Sweden,26,88,86,72,86,40,76
+Victor Osimhen,Galatasaray,87,ST,Nigeria,27,92,87,66,80,42,86
+Lautaro Martinez,Inter,89,ST,Argentina,28,84,88,76,88,48,82
+Julian Alvarez,Atletico Madrid,88,ST,Argentina,25,86,86,80,88,52,74
+Cole Palmer,Chelsea,87,CAM,England,23,78,82,86,88,45,66
+Son Heung-min,LAFC,87,LW,South Korea,33,88,88,82,88,44,70
+Antoine Griezmann,Atletico Madrid,87,ST,France,34,78,86,86,88,58,68
+Khvicha Kvaratskhelia,PSG,87,LW,Georgia,24,90,78,82,92,36,66
+Rafael Leao,AC Milan,86,LW,Portugal,26,94,80,76,90,28,76
+Ollie Watkins,Aston Villa,85,ST,England,30,88,84,72,82,42,78
+Viktor Gyokeres,Arsenal,87,ST,Sweden,27,90,88,68,82,44,88
+Benjamin Sesko,Manchester United,82,ST,Slovenia,22,86,80,62,76,38,82
+Endrick,Real Madrid,77,ST,Brazil,19,88,76,60,80,30,72
+Jordan Pickford,Everton,84,GK,England,31,52,15,82,50,85,78
+Andre Onana,Manchester United,82,GK,Cameroon,29,50,12,84,52,82,80
+Marc Guehi,Crystal Palace,84,CB,England,25,80,40,72,68,85,82
+Ben White,Arsenal,83,RB,England,28,76,45,76,72,83,78
+Antonee Robinson,Fulham,82,LB,United States,28,90,50,74,76,80,76
+Conor Gallagher,Atletico Madrid,83,CM,England,25,78,66,78,80,80,82
+Eberechi Eze,Arsenal,84,CAM,England,27,84,74,80,88,48,68
+Dominic Solanke,Tottenham Hotspur,83,ST,England,28,82,80,66,78,44,82
